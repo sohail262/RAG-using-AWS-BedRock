@@ -1,2 +1,9 @@
+numpy<2
+pyarrow
+streamlit
 boto3
+langchain
+langchain-community
+faiss-cpu
+scikit-learn
 awscli
